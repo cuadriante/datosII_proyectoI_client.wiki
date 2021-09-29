@@ -1,4 +1,4 @@
-Algoritmos y Bases de Datos 2
+Algoritmos y Estructuras de Datos 2
 
 2021
 
