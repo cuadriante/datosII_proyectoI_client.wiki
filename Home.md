@@ -9,7 +9,7 @@ Estudiantes:
 * Adriana María Calderón Barboza
 * Kevin Antonio Carranza Blanco
 
-[Descripcion del problema](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
+[Descripcion de las estructuras de datos desarrolladas](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
 
 Planificación y administración del proyecto (Jira):
 * https://proyecto-algoritmos2-01.atlassian.net/jira/software/projects/PROYEC/boards/1
