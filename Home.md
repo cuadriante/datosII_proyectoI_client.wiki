@@ -1,7 +1,6 @@
-Algoritmos y Estructuras de Datos 2
-
-2021
-
+Tecnologico de Costa Rica
+II Semestre 2021
+Algoritmos y Estructuras de Datos II
 Primer Proyecto Programado
 
 Estudiantes:
