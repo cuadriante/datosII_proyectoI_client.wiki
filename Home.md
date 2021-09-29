@@ -10,6 +10,7 @@ Estudiantes:
 * Kevin Antonio Carranza Blanco
 
 [Descripcion del problema](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-del-problema)
+
 [Descripcion de las estructuras de datos desarrolladas](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
 
 
