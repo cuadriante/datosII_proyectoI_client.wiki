@@ -14,6 +14,8 @@ Estudiantes:
 
 [Descripcion de las estructuras de datos desarrolladas](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
 
+[Diagrama de Clases](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Diagrama-de-Clases)
+
 
 Planificación y administración del proyecto (Jira):
 * https://proyecto-algoritmos2-01.atlassian.net/jira/software/projects/PROYEC/boards/1
