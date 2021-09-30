@@ -1,1 +1,1 @@
-Falta
+El diagrama de clases para el proyecto del server y el proyecto del cliente fue realizado en LucidChart. Puede visualizarse utlizando el siguiente enlance: https://lucid.app/lucidchart/invitations/accept/inv_bcf869b9-e0a6-4dda-bc75-1f64a4a16397?view_items=gpee-KvHTLYZ
