@@ -1,7 +1,7 @@
 Tecnologico de Costa Rica
 II Semestre 2021
 Algoritmos y Estructuras de Datos II
-Primer Proyecto Programado
+Primer Proyecto Programado: Crazy Breakout
 
 Estudiantes:
 
@@ -9,6 +9,8 @@ Estudiantes:
 * Kevin Antonio Carranza Blanco
 
 [Descripcion del problema](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-del-problema)
+
+[Descripción de los algoritmos utilizados](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-detallada-de-los-algoritmos-desarrollados)
 
 [Descripcion de las estructuras de datos desarrolladas](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
 
