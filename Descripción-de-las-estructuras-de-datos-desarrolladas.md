@@ -9,4 +9,4 @@ La clase Game Window se utiliza para el almacenamiento y manejo de datos que apa
 ![GameWindow](https://github.com/cuadriante/datosII_proyectoI_client/blob/master/Wiki/gameWindowExample.jpeg)
 ## Command: manejo de estructura de mensajes
 La clase Command se utiliza para establecer los códigos de las acciones a utilizar en el intercambio de mensajes, para facilitar la lectura y envío de información. Esta estructura es necesaria tanto en el server como en el cliente. 
-![Command](https://github.com/cuadriante/datosII_proyectoI_client/blob/master/Wiki/gameWindowExample.jpeg)
+![Command](https://github.com/cuadriante/datosII_proyectoI_client/blob/master/Wiki/CommandExample.jpeg)
