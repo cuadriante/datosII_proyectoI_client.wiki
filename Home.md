@@ -16,6 +16,8 @@ Estudiantes:
 
 [Diagrama de Clases](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Diagrama-de-Clases)
 
+[Problemas encontrados](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Problemas-Encontrados)
+
 
 Planificación y administración del proyecto (Jira):
 * https://proyecto-algoritmos2-01.atlassian.net/jira/software/projects/PROYEC/boards/1
