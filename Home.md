@@ -3,10 +3,9 @@ II Semestre 2021
 Algoritmos y Estructuras de Datos II
 Primer Proyecto Programado: Crazy Breakout
 
-Estudiantes:
+Estudiante:
 
 * Adriana María Calderón Barboza
-* Kevin Antonio Carranza Blanco
 
 [Descripcion del problema](https://github.com/cuadriante/datosII_proyectoI_client/wiki/Descripci%C3%B3n-del-problema)
 
